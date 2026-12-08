@@ -1,0 +1,759 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Review do site BR — Terrible Enfant</title>
+<link rel="icon" href="../brand/assets/te-iso.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#ffffff; --stone:#e1e1e0; --ink:#0d0d0d; --night:#0a0a0a;
+  --mute:rgba(13,13,13,.62); --line:rgba(13,13,13,.16); --faint:rgba(13,13,13,.04);
+  --p0:#a3241b; --p1:#b9791a; --p2:#6f6f6b; --ok:#2f6b3a;
+  --serif:'Cormorant',Georgia,'Times New Roman',serif;
+  --sans:'IBM Plex Sans','Helvetica Neue',Arial,sans-serif;
+  --gut:clamp(16px,3vw,48px);
+}
+*{box-sizing:border-box}
+html{background:var(--stone);-webkit-text-size-adjust:100%;scroll-padding-top:110px}
+body{margin:0;background:var(--stone);color:var(--ink);font:400 1rem/1.55 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+img{max-width:100%;display:block}
+:focus-visible{outline:1.5px solid currentColor;outline-offset:3px}
+.lab{margin:0;font:500 .7rem/1.35 var(--sans);letter-spacing:.07em;text-transform:uppercase;color:var(--mute)}
+code{font:500 .85em/1 ui-monospace,Menlo,monospace;background:var(--faint);padding:.1em .35em;border-radius:3px}
+
+.top{background:var(--night);color:var(--paper);padding:18px var(--gut);display:flex;align-items:center;justify-content:space-between;gap:16px}
+.wm{font:500 clamp(1.1rem,2.4vw,1.5rem)/1 var(--serif);letter-spacing:.14em;text-transform:uppercase}
+.top .lab{color:rgba(255,255,255,.62);text-align:right}
+
+.hero{background:var(--night);color:var(--paper);padding:clamp(36px,6vw,88px) var(--gut) clamp(28px,4vw,56px);border-top:1px solid rgba(255,255,255,.12)}
+.hero .lab{color:rgba(255,255,255,.6)}
+.hero h1{margin:.3em 0 .3em;font:400 clamp(2.4rem,6.5vw,5.2rem)/.95 var(--serif);letter-spacing:-.01em}
+.hero h1 i{font-style:italic}
+.hero p{margin:0;max-width:46rem;color:rgba(255,255,255,.76)}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.stat{border:1px solid rgba(255,255,255,.22);padding:12px 16px;min-width:120px}
+.stat b{display:block;font:500 2rem/1 var(--serif)}
+.stat span{font:500 .7rem/1.3 var(--sans);letter-spacing:.07em;text-transform:uppercase;color:rgba(255,255,255,.62)}
+.stat.p0 b{color:#ff8a80}.stat.p1 b{color:#f3c46b}
+
+.bar{position:sticky;top:0;z-index:20;background:rgba(225,225,224,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px var(--gut);display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between}
+.bar nav{display:flex;gap:6px;flex-wrap:wrap}
+.bar a.jump{font:500 .78rem/1 var(--sans);text-decoration:none;padding:9px 12px;border:1px solid var(--ink);background:var(--paper)}
+.bar a.jump.dark{background:var(--ink);color:var(--paper)}
+.flt{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.flt button{font:500 .74rem/1 var(--sans);letter-spacing:.04em;padding:9px 11px;border:1px solid var(--line);background:transparent;cursor:pointer;color:var(--ink);min-height:36px}
+.flt button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.flt label{font:500 .74rem/1 var(--sans);display:flex;align-items:center;gap:6px;cursor:pointer;padding-left:6px}
+
+main{padding:0 var(--gut) 80px;max-width:1240px;margin:0 auto}
+.block{background:var(--paper);margin-top:28px;padding:clamp(20px,3vw,36px)}
+.block h2{margin:.2em 0 .4em;font:400 clamp(1.8rem,3.6vw,2.6rem)/1.05 var(--serif)}
+.block p{max-width:52rem}
+.top5{margin:12px 0 0;padding:0;list-style:none;counter-reset:t}
+.top5 li{counter-increment:t;display:grid;grid-template-columns:40px 1fr;gap:10px;padding:12px 0;border-top:1px solid var(--line)}
+.top5 li::before{content:counter(t);font:500 1.6rem/1 var(--serif)}
+.top5 a{text-decoration:none;border-bottom:1px solid var(--line)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:14px}
+.legend div{display:flex;gap:8px;align-items:center;font-size:.86rem}
+.method{font-size:.88rem;color:var(--mute)}
+.method ul{margin:.4em 0 0;padding-left:1.2em}
+
+.sec{margin-top:56px}
+.sec>header{border-bottom:2px solid var(--ink);padding-bottom:10px;display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.sec>header h2{margin:0;font:400 clamp(2.4rem,6vw,4.4rem)/.95 var(--serif)}
+.sub{margin-top:34px}
+.sub>h3{margin:0 0 4px;font:500 1.6rem/1.1 var(--serif)}
+.sub>p.note{margin:0 0 12px;color:var(--mute);font-size:.92rem;max-width:52rem}
+
+.f{background:var(--paper);margin-top:12px;border-left:4px solid var(--p2);display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.f[data-p=P0]{border-left-color:var(--p0)}
+.f[data-p=P1]{border-left-color:var(--p1)}
+.f[data-p=OK]{border-left-color:var(--ok)}
+.f.has-img{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}
+.f .txt{padding:18px 20px 20px}
+.f .meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:8px}
+.id{font:600 .72rem/1 ui-monospace,Menlo,monospace;color:var(--mute);margin-right:4px}
+.chip{font:600 .66rem/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:5px 7px;border:1px solid currentColor}
+.chip.P0{background:var(--p0);color:#fff;border-color:var(--p0)}
+.chip.P1{background:var(--p1);color:#fff;border-color:var(--p1)}
+.chip.P2{color:var(--p2)}
+.chip.OK{background:var(--ok);color:#fff;border-color:var(--ok)}
+.chip.own{color:var(--ink);border-color:var(--line)}
+.f h4{margin:2px 0 6px;font:600 1.02rem/1.35 var(--sans)}
+.f p{margin:.35em 0}
+.f .fix{margin-top:10px;padding:10px 12px;background:var(--faint);border-left:2px solid var(--ink);font-size:.93rem}
+.f .fix b{font:600 .68rem/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:4px}
+.f ul{margin:.3em 0;padding-left:1.15em}
+.f .done{margin-top:12px;display:flex;align-items:center;gap:8px;font:500 .78rem/1 var(--sans);color:var(--mute);cursor:pointer;width:max-content}
+.f .done input{width:18px;height:18px;accent-color:var(--ink)}
+.f.is-done{opacity:.5}
+.f.is-done h4{text-decoration:line-through}
+.shots{background:#f4f4f3;padding:14px;display:flex;flex-direction:column;gap:10px;justify-content:center}
+.shots.row{flex-direction:row;align-items:flex-start}
+.shots.row figure{flex:1}
+.shots figure{margin:0}
+.shots a{display:block;border:1px solid var(--line);background:#fff}
+.shots figcaption{font:500 .7rem/1.3 var(--sans);color:var(--mute);margin-top:5px}
+.shots.phone a{max-width:280px;margin:0 auto}
+.shots.row.phone a{max-width:none}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin-top:8px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 .68rem/1.2 var(--sans);letter-spacing:.07em;text-transform:uppercase;color:var(--mute)}
+td.bad{color:var(--p0);font-weight:600}
+td.mid{color:var(--p1);font-weight:600}
+.tw{overflow-x:auto}
+.hidden{display:none!important}
+footer.end{padding:40px var(--gut);text-align:center;color:var(--mute);font-size:.82rem}
+@media (max-width:820px){
+  .f.has-img{grid-template-columns:1fr}
+  .shots.row{flex-direction:column}
+  .bar{position:static}
+  html{scroll-padding-top:10px}
+}
+</style>
+</head>
+<body>
+<div class="top"><div class="wm">Terrible Enfant</div><p class="lab">Review UX/UI · site BR<br>8 dez 2026</p></div>
+
+<section class="hero" id="top">
+  <p class="lab">terribleenfant.com.br · V1 publicada em 7 dez 2026</p>
+  <h1>Review do site, <i>desktop e mobile</i></h1>
+  <p>Revisão completa de UX, UI e responsividade da primeira versão da loja. Cada item tem prioridade, responsável sugerido, o que vimos e como corrigir. Marque “Resolvido” conforme for fechando (fica salvo só no seu navegador).</p>
+  <div class="stats" id="stats"></div>
+</section>
+
+<div class="bar">
+  <nav aria-label="Seções">
+    <a class="jump" href="#prioridades">Prioridades</a>
+    <a class="jump dark" href="#desktop">1 · Desktop</a>
+    <a class="jump dark" href="#mobile">2 · Mobile + tablet</a>
+  </nav>
+  <div class="flt" role="group" aria-label="Filtrar por prioridade">
+    <button type="button" data-f="all" aria-pressed="true">Todos</button>
+    <button type="button" data-f="P0" aria-pressed="false">P0</button>
+    <button type="button" data-f="P1" aria-pressed="false">P1</button>
+    <button type="button" data-f="P2" aria-pressed="false">P2</button>
+    <label><input type="checkbox" id="hideDone"> Ocultar resolvidos</label>
+  </div>
+</div>
+
+<main>
+
+<section class="block" id="prioridades">
+  <p class="lab">Para começar amanhã</p>
+  <h2>O que corrigir primeiro</h2>
+  <ol class="top5">
+    <li><div><a href="#M-01"><b>M-01 · No celular e no tablet não dá para finalizar a compra.</b></a> A sacola abre por trás da própria máscara escura e o botão “Finalizar compra” não responde. Hoje, quem compra pelo celular não consegue pagar.</div></li>
+    <li><div><a href="#M-02"><b>M-02 · Em celulares de 360 px o botão de menu fica fora da tela.</b></a> 360 px é a largura dos Androids mais comuns no Brasil.</div></li>
+    <li><div><a href="#M-11"><b>M-11 · No tablet (768–1023 px) o menu abre uma tela branca vazia.</b></a> Não há categorias, só um botão “Busca” sem estilo.</div></li>
+    <li><div><a href="#D-23"><b>D-23 · A imagem de compartilhamento (og:image) dá 404.</b></a> Todo link enviado por WhatsApp e Instagram aparece sem imagem, justo na semana de lançamento.</div></li>
+    <li><div><a href="#D-07"><b>D-07 · Texto provisório na home (“°XXX PITON”).</b></a> O card “Mais” também mostra uma bolsa que não está à venda.</div></li>
+    <li><div><a href="#D-01"><b>D-01 / M-04 · Rolagem horizontal na home desktop e pontos do carrossel quebrados no mobile.</b></a> São os dois defeitos visuais que mais passam a impressão de “site inacabado”.</div></li>
+    <li><div><a href="#D-12"><b>D-12 · Decidir e mostrar o parcelamento nos preços.</b></a> Num tíquete de R$ 2.500 a R$ 3.300, o cliente brasileiro espera ver “10x de…” antes de clicar.</div></li>
+  </ol>
+  <div class="legend">
+    <div><span class="chip P0">P0</span> bloqueia venda ou navegação</div>
+    <div><span class="chip P1">P1</span> alto impacto em conversão ou marca</div>
+    <div><span class="chip P2">P2</span> polimento</div>
+    <div><span class="chip OK">OK</span> funciona / ponto positivo</div>
+  </div>
+  <div class="legend">
+    <div><span class="chip own">JET</span> desenvolvimento / plataforma</div>
+    <div><span class="chip own">TE</span> conteúdo, fotos, textos</div>
+    <div><span class="chip own">DECISÃO</span> precisa de definição antes de executar</div>
+  </div>
+  <div class="method" style="margin-top:22px">
+    <p class="lab">Como testamos</p>
+    <ul>
+      <li>Navegador Chromium automatizado (Playwright) em 1920, 1440, 1280 e 1024 px (desktop), 1024 × 1366, 820 e 768 px (tablet), e emulação de iPhone 14 (390 px), Pixel 7 (412 px) e Android de 360 px.</li>
+      <li>Fluxo testado: home → menu → busca → listagem → filtro → produto → tamanho → frete → sacola → checkout (até a etapa de identificação, sem compra). O formulário de contato não foi enviado.</li>
+      <li>Lighthouse 12.6 na home, em uma listagem e em uma página de produto (mobile 4G simulado e desktop).</li>
+      <li>Emulação não é aparelho real: <b>M-01 e M-02 devem ser confirmados hoje num iPhone e num Android de verdade</b> (são problemas de CSS, então devem se repetir).</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================ DESKTOP ============================ -->
+<section class="sec" id="desktop">
+  <header><h2>1 · Desktop</h2><p class="lab">1024 – 1920 px</p></header>
+
+  <div class="sub">
+    <h3>1.1 · Navegação e header</h3>
+    <p class="note">O menu lateral abre e fecha bem, e a busca funciona com sugestão instantânea (a palavra “sukhoi” traz o produto). Os problemas estão na estrutura e nos detalhes.</p>
+
+    <article class="f" id="D-01" data-p="P1">
+      <div class="txt">
+        <div class="meta"><span class="id">D-01</span><span class="chip P1">P1</span><span class="chip own">JET</span></div>
+        <h4>Rolagem horizontal de 30 px na home, em todas as larguras de desktop</h4>
+        <p>A home tem 30 px a mais que a tela (medido em 1024, 1280, 1440 e 1920 px), então a página “escorrega” para o lado no trackpad e aparece uma barra horizontal. Nas outras páginas isso não acontece, então a causa está num elemento exclusivo da home: o slider do hero ou o banner de privacidade, que começa em <code>left:-10px</code>.</p>
+        <div class="fix"><b>Correção</b>Achar o elemento que passa da largura (no DevTools: <code>document.documentElement.scrollWidth</code> &gt; <code>clientWidth</code>) e corrigir na origem. Como proteção extra: <code>overflow-x: clip</code> no <code>body</code>.</div>
+      </div>
+    </article>
+
+    <article class="f" id="D-02" data-p="P1">
+      <div class="txt">
+        <div class="meta"><span class="id">D-02</span><span class="chip P1">P1</span><span class="chip own">DECISÃO</span><span class="chip own">JET</span></div>
+        <h4>Duas estruturas de categorias diferentes no mesmo site</h4>
+        <ul>
+          <li><b>Menu:</b> NEW IN (<code>/new-in/c</code>, 12 produtos) · BOTAS · MOCASSINS (11) · SAPATOS · ACESSÓRIOS.</li>
+          <li><b>Home:</b> “Novidades” (<code>/novedades/g</code>, slug em espanhol, só 4 produtos) · card “Sapatos” que abre “Sapatos e Mocassins” (<code>/sapatos-e-mocassins-/g</code>, 32 produtos) · card “Mais” que abre Acessórios.</li>
+        </ul>
+        <p>“Novidades” e “NEW IN” deveriam ser a mesma coleção e hoje mostram produtos diferentes. Cada caminho leva a uma loja diferente.</p>
+        <div class="fix"><b>Correção</b>Definir uma única árvore (por exemplo Novidades · Botas · Mocassins · Sapatos · Acessórios), usar os mesmos nomes no menu, na home e no rodapé, e trocar os slugs para português (<code>/novidades</code>), com redirect 301 dos antigos.</div>
+      </div>
+    </article>
+
+    <article class="f" id="D-03" data-p="P2">
+      <div class="txt">
+        <div class="meta"><span class="id">D-03</span><span class="chip P2">P2</span><span class="chip own">DECISÃO</span><span class="chip own">TE</span></div>
+        <h4>Mistura de português, inglês e espanhol na interface</h4>
+        <p>NEW IN e ABOUT US (inglês); “CUERO RABIOSO 100% / HECHO A MANO” nos cards (espanhol); “Elegance born from disobedience” e “We dress the wound” em Quem Somos; nomes de produto com cor em espanhol (SUKHOI <b>NEGRA</b>, RAPTOR REPTIL <b>BLANCO</b>, SANTE PITON <b>SUELA</b>, CALZADOR ALPACA).</p>
+        <div class="fix"><b>Correção</b>Decidir a regra: o nome próprio do modelo pode ficar no original (SUKHOI, RAPTOR), mas os rótulos da interface e os descritores de cor e material devem ficar em português (Preto, Branco, Sola…). Os taglines em inglês podem ficar, se for uma escolha de marca, mas aí que sejam todos e de propósito.</div>
+      </div>
+    </article>
+
+    <article class="f has-img" id="D-04" data-p="P2">
+      <div class="txt">
+        <div class="meta"><span class="id">D-04</span><span class="chip P2">P2</span><span class="chip own">JET</span></div>
+        <h4>Busca funciona, mas o campo é minúsculo</h4>
+        <p>Ao clicar na lupa, o header vira branco e aparece uma linha fina com texto de cerca de 10 px, que quase não se vê. A busca sem termo (<code>/busca</code>) mostra o título “NULL”.</p>
+        <p>As buscas “bota”, “mocassim”, “preto” e “couro” trazem resultados, o que é bom. Já “bolsa” não traz nada, embora a home mostre uma bolsa (ver D-07).</p>
+        <div class="fix"><b>Correção</b>Campo com pelo menos 16 px de texto e altura de 44 px ou mais, com foco automático. Busca vazia: esconder o título ou mostrar “Buscar produtos”.</div>
+      </div>
+      <div class="shots"><figure><a href="img/d-busca.jpg" target="_blank"><img src="img/d-busca.jpg" alt="Barra de busca desktop aberta" loading="lazy"></a><figcaption>Busca aberta, 1440 px</figcaption></figure>
+      <figure><a href="img/d-menu.jpg" target="_blank"><img src="img/d-menu.jpg" alt="Menu lateral desktop" loading="lazy"></a><figcaption>Menu lateral: funciona (NEW IN em inglês, ver D-03)</figcaption></figure></div>
+    </article>
+  </div>
+
+  <div class="sub">
+    <h3>1.2 · Home</h3>
+
+    <article class="f has-img" id="D-05" data-p="P1">
+      <div class="txt">
+        <div class="meta"><span class="id">D-05</span><span class="chip P1">P1</span><span class="chip own">TE</span><span class="chip own">JET</span></div>
+        <h4>Hero sem mensagem e sem chamada para ação</h4>
+        <p>A primeira tela são duas fotos editoriais, sem título, coleção ou botão, e as imagens não têm link. O H1 (“Terrible Enfant: sapatos e acessórios de couro”) existe no código, mas não aparece. Quem chega por um anúncio não sabe o que fazer.</p>
+        <div class="fix"><b>Correção</b>Cada slide com um link (coleção ou produto da foto) e uma linha curta de texto com CTA (“Ver novidades”). O texto e o CTA saem do brief de lançamento.</div>
+      </div>
+      <div class="shots"><figure><a href="img/d-home-fold.jpg" target="_blank"><img src="img/d-home-fold.jpg" alt="Home desktop, primeira dobra" loading="lazy"></a><figcaption>Home 1440 × 900: sem mensagem nem CTA, com o banner de privacidade por cima</figcaption></figure></div>
+    </article>
+
+    <article class="f" id="D-06" data-p="P1">
+      <div class="txt">
+        <div class="meta"><span class="id">D-06</span><span class="chip P1">P1</span><span class="chip own">JET</span><span class="chip own">DECISÃO</span></div>
+        <h4>Banner de privacidade cobre o hero e é só um aviso</h4>
+        <p>A faixa “Para sua maior segurança, atualizamos a Política…” fica em cima da foto principal em todas as páginas, até o clique em ENTENDI. Ela não oferece aceitar ou recusar cookies.</p>
+        <div class="fix"><b>Correção</b>Faixa mais baixa e discreta, colada na borda inferior. Se for rodar Meta Pixel ou GA4 para mídia paga, validar com o jurídico se a LGPD exige consentimento (aceitar/recusar) e, nesse caso, usar um banner de consentimento de verdade.</div>
+      </div>
+    </article>
+
+    <article class="f has-img" id="D-07" data-p="P1">
+      <div class="txt">
+        <div class="meta"><span class="id">D-07</span><span class="chip P1">P1</span><span class="chip own">TE</span></div>
+        <h4>Cards de categoria com texto provisório e uma bolsa que não está à venda</h4>
+        <ul>
+          <li>O card Botas diz <b>“°XXX PITON”</b>, um placeholder. Os outros dizem “°SAPATOS” e “°MAIS”, então este deveria dizer “°BOTAS”.</li>
+          <li>“DESTREZA 0067” está repetido igual nos três cards, e “CUERO RABIOSO 100% / HECHO A MANO” está em espanhol.</li>
+          <li>O card <b>“Mais”</b> mostra uma bolsa croco, mas Acessórios só tem TAUNUS e CALZADOR ALPACA, e buscar “bolsa” não traz resultado.</li>
+          <li>O texto dos rótulos tem cerca de 8 px, ilegível. Ele está dentro da imagem PNG, então não dá para editar pelo painel.</li>
+        </ul>
+        <div class="fix"><b>Correção</b>Reexportar os três PNG com o texto final (ou tirar o texto da imagem). Trocar a foto do card “Mais” por um produto que existe na loja, ou subir a bolsa no catálogo.</div>
+      </div>
+      <div class="shots"><figure><a href="img/d-cards-zoom.jpg" target="_blank"><img src="img/d-cards-zoom.jpg" alt="Zoom dos rótulos dos cards" loading="lazy"></a><figcaption>Zoom 2× nos rótulos: “°XXX PITON”</figcaption></figure>
+      <figure><a href="img/d-cards.jpg" target="_blank"><img src="img/d-cards.jpg" alt="Cards de categoria da home" loading="lazy"></a><figcaption>Cards Botas / Sapatos / Mais</figcaption></figure></div>
+    </article>
+
+    <article class="f" id="D-08" data-p="P2">
+      <div class="txt">
+        <div class="meta"><span class="id">D-08</span><span class="chip P2">P2</span><span class="chip own">JET</span><span class="chip own">TE</span></div>
+        <h4>Cards de categoria e Novidades sem resposta ao mouse e sem “ver tudo”</h4>
+        <p>Os cards Botas, Sapatos e Mais não mudam no hover, então nada indica que são clicáveis. A seção NOVIDADES mostra 4 produtos e não tem link para a coleção completa. Os cards de produto funcionam bem no hover (trocam de foto e mostram COMPRAR).</p>
+        <div class="fix"><b>Correção</b>Hover sutil nos cards (zoom leve na foto ou sublinhado no nome) e um link “Ver todas as novidades →” abaixo da grade.</div>
+      </div>
+    </article>
+
+    <article class="f has-img" id="D-09" data-p="P1">
+      <div class="txt">
+        <div class="meta"><span class="id">D-09</span><span class="chip P1">P1</span><span class="chip own">JET</span><span class="chip own">DECISÃO</span></div>
+        <h4>O bloco “Contato / Venha nos visitar” não tem um objetivo claro</h4>
+        <p>O bloco aparece acima do rodapé em todas as páginas (inclusive produto e 404). O formulário tem só Nome e Email, sem campo de mensagem e sem dizer o que acontece ao enviar. “Venha nos visitar” não traz endereço nem botão de agendar. A tipografia (Inter Bold grande) não conversa com o resto do site.</p>
+        <div class="fix"><b>Correção</b>Escolher um objetivo. Opção A: <b>newsletter</b> (“10% na primeira compra”, se o cupom BEMVINDA continuar valendo), com confirmação de envio. Opção B: <b>showroom</b>, com endereço, horários e o botão “Agendar visita” (já existe no rodapé). Mostrar o bloco só na home.</div>
+      </div>
+      <div class="shots"><figure><a href="img/d-contato-footer.jpg" target="_blank"><img src="img/d-contato-footer.jpg" alt="Bloco de contato e rodapé" loading="lazy"></a><figcaption>Contato e rodapé: o rodapé preto é mais estreito que o bloco cinza (D-10)</figcaption></figure></div>
+    </article>
+
+    <article class="f" id="D-10" data-p="P2">
+      <div class="txt">
+        <div class="meta"><span class="id">D-10</span><span class="chip P2">P2</span><span class="chip own">JET</span></div>
+        <h4>Rodapé: desalinhado e com elementos que não funcionam</h4>
+        <ul>
+          <li>O rodapé é um “card” preto com cantos arredondados e sombra, mais estreito que o bloco cinza de cima. Parece sobra de template.</li>
+          <li>As bandeiras BR / US / ES não fazem nada ao clicar e não têm texto alternativo.</li>
+          <li><b>O ícone do Instagram não tem link</b> (o do WhatsApp funciona).</li>
+          <li>“Certificado: Let’s Encrypt” é o SSL gratuito padrão e não passa confiança ao cliente. Melhor remover ou trocar por algo relevante (Reclame Aqui, Google Loja Confiável).</li>
+        </ul>
+        <div class="fix"><b>Correção</b>Rodapé em largura total e sem sombra; link do Instagram; tirar as bandeiras até existir tradução real; revisar os selos.</div>
+      </div>
+    </article>
+  </div>
+
+  <div class="sub">
+    <h3>1.3 · Listagem de produtos (categorias)</h3>
+    <p class="note">A grade de 4 colunas é limpa e o filtro abre e filtra. Os problemas são de conteúdo e de detalhe.</p>
+
+    <article class="f has-img" id="D-11" data-p="P1">
+      <div class="txt">
+        <div class="meta"><span class="id">D-11</span><span class="chip P1">P1</span><span class="chip own">TE</span></div>
+        <h4>Fotos de produto sem padrão e em baixa resolução</h4>
+        <p>A escala, o enquadramento e o ângulo mudam de produto para produto. O SPUTNIK NEGRO, por exemplo, aparece como um par visto de cima, maior que os outros. As miniaturas têm <b>350 × 350 px</b>, exibidas a cerca de 300 px, então em telas retina (todo Mac e iPhone) ficam borradas.</p>
+        <div class="fix"><b>Correção</b>Guia de fotografia de catálogo: mesmo ângulo (perfil, bico para a esquerda), mesma escala, mesma sombra. Exportar a pelo menos 1200 × 1200 px; a plataforma gera os tamanhos menores.</div>
+      </div>
+      <div class="shots"><figure><a href="img/d-plp.jpg" target="_blank"><img src="img/d-plp.jpg" alt="Listagem Sapatos e Mocassins" loading="lazy"></a><figcaption>Sapatos e Mocassins, 1440 px</figcaption></figure></div>
+    </article>
+
+    <article class="f" id="D-12" data-p="P1">
+      <div class="txt">
+        <div class="meta"><span class="id">D-12</span><span class="chip P1">P1</span><span class="chip own">DECISÃO</span><span class="chip own">JET</span></div>
+        <h4>Preços sem parcelamento (home, listagem e produto)</h4>
+        <p>Os preços vão de R$ 2.579 a R$ 3.309 e não mostram parcelamento em lugar nenhum. A página “Pagamento” diz que dá para parcelar, mas o cliente só vê isso no checkout. No Brasil, nesse tíquete, o “10x de…” no card é praticamente obrigatório.</p>
+        <div class="fix"><b>Correção</b>Definir o número de parcelas sem juros (custo no Mercado Pago) e mostrar “ou 10x de R$ 308,90 sem juros” abaixo do preço, no card e na página de produto. Se houver desconto no Pix, mostrar também.</div>
+      </div>
+    </article>
+
+    <article class="f" id="D-13" data-p="P2">
+      <div class="txt">
+        <div class="meta"><span class="id">D-13</span><span class="chip P2">P2</span><span class="chip own">JET</span></div>
+        <h4>Título da categoria fora do sistema tipográfico</h4>
+        <p>“SAPATOS E MOCASSINS” está em Inter Black, um grotesco pesado, enquanto a home usa serif condensada (NOVIDADES) e as páginas institucionais usam Didot. Ainda há cerca de 100 px de espaço vazio entre a barra de filtro e a grade. No código, o título não é um H1 (ruim para SEO).</p>
+        <div class="fix"><b>Correção</b>Usar o mesmo estilo de título da home e marcar como <code>&lt;h1&gt;</code>. Reduzir o espaço acima da grade.</div>
+      </div>
+    </article>
+
+    <article class="f has-img" id="D-14" data-p="P2">
+      <div class="txt">
+        <div class="meta"><span class="id">D-14</span><span class="chip P2">P2</span><span class="chip own">JET</span></div>
+        <h4>Filtro com tamanhos fora de ordem</h4>
+        <p>Os tamanhos aparecem como 39, 40, 42, 41, 43, 38, 44, 37. O painel tem fundo creme, uma cor que não existe no resto do site, e os tamanhos são texto solto, sem aparência de opção clicável.</p>
+        <div class="fix"><b>Correção</b>Ordenar de 37 a 44, mostrar os tamanhos como botões em grade (como na página de produto) e usar fundo branco.</div>
+      </div>
+      <div class="shots"><figure><a href="img/d-filtro.jpg" target="_blank"><img src="img/d-filtro.jpg" alt="Painel de filtro" loading="lazy" style="max-width:340px;margin:0 auto"></a><figcaption>Painel “Filtrar”</figcaption></figure></div>
+    </article>
+  </div>
+
+  <div class="sub">
+    <h3>1.4 · Página de produto</h3>
+    <p class="note">Funciona: escolher tamanho, ver o aviso de “selecione um tamanho”, calcular frete por CEP (6 transportadoras e retirada) e adicionar à sacola.</p>
+
+    <article class="f has-img" id="D-15" data-p="P1">
+      <div class="txt">
+        <div class="meta"><span class="id">D-15</span><span class="chip P1">P1</span><span class="chip own">JET</span></div>
+        <h4>Guia de tamanhos escondido no fim da descrição</h4>
+        <p>A tabela Brasil / Argentina / UK / US / cm existe, mas está enterrada no texto da descrição. Para um sapato feito na Argentina, numeração é a maior dúvida antes da compra e a principal causa de troca.</p>
+        <p>Os tamanhos esgotados (37, 44) aparecem só em cinza claro riscado, com pouco contraste, e não há “avise-me quando chegar”.</p>
+        <div class="fix"><b>Correção</b>Link “Guia de tamanhos” ao lado de “Tamanho”, abrindo a tabela num modal. Esgotados com contraste maior e, se a plataforma permitir, “Avise-me”.</div>
+      </div>
+      <div class="shots"><figure><a href="img/d-pdp.jpg" target="_blank"><img src="img/d-pdp.jpg" alt="Página de produto desktop" loading="lazy"></a><figcaption>Produto, 1440 px: sem guia de tamanhos e sem parcelamento perto do preço</figcaption></figure></div>
+    </article>
+
+    <article class="f" id="D-16" data-p="P1">
+      <div class="txt">
+        <div class="meta"><span class="id">D-16</span><span class="chip P1">P1</span><span class="chip own">TE</span><span class="chip own">JET</span></div>
+        <h4>Fotos da página de produto pequenas e sem zoom</h4>
+        <p>As fotos têm 560 × 560 px e aparecem a 470 px, então ficam borradas em telas retina. Não há zoom nem tela cheia. Num sapato de R$ 3.000, a textura do couro (píton, croco) é o argumento de venda. A 3ª foto tem escala diferente das outras.</p>
+        <div class="fix"><b>Correção</b>Subir as fotos a 1600 px ou mais; ativar zoom no hover (desktop) e tela cheia com pinça (mobile).</div>
+      </div>
+    </article>
+
+    <article class="f has-img" id="D-17" data-p="P1">
+      <div class="txt">
+        <div class="meta"><span class="id">D-17</span><span class="chip P1">P1</span><span class="chip own">JET</span><span class="chip own">DECISÃO</span></div>
+        <h4>“Compre Junto” com layout quebrado</h4>
+        <p>A miniatura da calçadeira está minúscula e desalinhada, há uma grande área vazia, e o botão COMPRAR JUNTO, em cinza, parece desabilitado. A sugestão em si (calçadeira de R$ 1.484 junto com a bota) não foi pensada como combinação. Logo abaixo, “Produtos relacionados” ocupa 3 de 4 colunas, alinhado à esquerda, com título num peso diferente.</p>
+        <div class="fix"><b>Correção</b>Desligar o Compre Junto até haver combinações pensadas (por exemplo kit de cuidado + sapato). Centralizar os relacionados ou mostrar 4.</div>
+      </div>
+      <div class="shots"><figure><a href="img/d-compre-junto.jpg" target="_blank"><img src="img/d-compre-junto.jpg" alt="Compre Junto e Produtos relacionados" loading="lazy"></a><figcaption>Compre Junto e Produtos relacionados</figcaption></figure></div>
+    </article>
+
+    <article class="f has-img" id="D-18" data-p="P2">
+      <div class="txt">
+        <div class="meta"><span class="id">D-18</span><span class="chip P2">P2</span><span class="chip own">JET</span></div>
+        <h4>Aviso de “adicionado” em verde genérico</h4>
+        <p>O toast verde (“Adicionado ao Carrinho / Produto adicionado no carrinho com sucesso”) é o padrão da plataforma: fora da paleta, redundante e por cima do ícone da sacola.</p>
+        <div class="fix"><b>Correção</b>Preto e branco, uma linha só (“Adicionado à sacola”), sem cobrir o header. No desktop a sacola lateral já abre e já serve de confirmação.</div>
+      </div>
+      <div class="shots"><figure><a href="img/d-toast.jpg" target="_blank"><img src="img/d-toast.jpg" alt="Toast verde de produto adicionado" loading="lazy"></a><figcaption>Toast verde sobre o header</figcaption></figure></div>
+    </article>
+
+    <article class="f" id="D-19" data-p="P2">
+      <div class="txt">
+        <div class="meta"><span class="id">D-19</span><span class="chip P2">P2</span><span class="chip own">DECISÃO</span></div>
+        <h4>Frete: o cliente vê R$ 88 de Sedex num sapato de R$ 3.089</h4>
+        <p>Para um CEP central de São Paulo, a cotação vai de R$ 88 (Sedex) a R$ 190. Nenhuma política de frete grátis é comunicada (o staging tinha “frete grátis acima de R$ 700”). A opção <b>Retirar</b> no showroom existe, mas não é destacada.</p>
+        <div class="fix"><b>Correção</b>Decidir a política de frete e comunicar numa faixa fina acima do header. Destacar “Retire grátis no showroom (Vila Buarque)” na página de produto.</div>
+      </div>
+    </article>
+  </div>
+
+  <div class="sub">
+    <h3>1.5 · Sacola e checkout</h3>
+    <article class="f has-img" id="D-20" data-p="OK">
+      <div class="txt">
+        <div class="meta"><span class="id">D-20</span><span class="chip OK">OK</span><span class="chip P2">P2</span><span class="chip own">JET</span></div>
+        <h4>No desktop, o fluxo até o checkout funciona</h4>
+        <p>Adicionar → a sacola lateral abre (com CEP e cupom) → FINALIZAR COMPRA → <code>/checkout/identification</code>. Testado em 1024, 1280 e 1440 px.</p>
+        <p>Polimento: o checkout e o login usam o visual padrão da plataforma (outra fonte, fundo cinza, selo “COMPRA 100% SEGURA”, logo pequeno). A transição da loja para o checkout parece trocar de site.</p>
+        <div class="fix"><b>Correção</b>Aplicar no checkout e no login as fontes e cores da loja, tanto quanto a plataforma permitir.</div>
+      </div>
+      <div class="shots"><figure><a href="img/d-minicart.jpg" target="_blank"><img src="img/d-minicart.jpg" alt="Sacola lateral desktop" loading="lazy"></a><figcaption>Sacola lateral (desktop)</figcaption></figure>
+      <figure><a href="img/d-checkout.jpg" target="_blank"><img src="img/d-checkout.jpg" alt="Checkout etapa identificação" loading="lazy"></a><figcaption>Checkout: identificação</figcaption></figure></div>
+    </article>
+  </div>
+
+  <div class="sub">
+    <h3>1.6 · Páginas institucionais</h3>
+    <p class="note">Quem Somos, Cuidados, Lojas, Entregas, Pagamento, Trocas e Compra Segura existem, todas com conteúdo completo e boa voz. Os problemas são de forma.</p>
+
+    <article class="f has-img" id="D-21" data-p="P2">
+      <div class="txt">
+        <div class="meta"><span class="id">D-21</span><span class="chip P2">P2</span><span class="chip own">JET</span></div>
+        <h4>Título duplicado em todas as páginas institucionais</h4>
+        <p>Cada página repete o título: primeiro em sans à esquerda (“Quem Somos”, “Cuidados”, “Lojas”), depois em serif itálico centralizado (“Cuidados”, “Lojas”, “Trocas e devoluções”).</p>
+        <div class="fix"><b>Correção</b>Remover o título sans do template e deixar só o editorial.</div>
+      </div>
+      <div class="shots"><figure><a href="img/d-quem.jpg" target="_blank"><img src="img/d-quem.jpg" alt="Página Quem Somos" loading="lazy"></a><figcaption>Quem Somos: título repetido</figcaption></figure></div>
+    </article>
+
+    <article class="f" id="D-22" data-p="P1">
+      <div class="txt">
+        <div class="meta"><span class="id">D-22</span><span class="chip P1">P1</span><span class="chip own">JET</span></div>
+        <h4>As fontes das páginas institucionais só existem no Mac e no iPhone</h4>
+        <p>Os títulos usam <code>Didot, "Bodoni 72", "Playfair Display", Georgia</code> e o texto usa <code>Helvetica Neue</code>. Nenhuma é carregada como webfont (o site só carrega Inter e Instrument Serif). Resultado: no Windows aparece Georgia e Arial, e no Android uma serif genérica. As páginas que revisamos no Mac não são as que a maioria vê.</p>
+        <div class="fix"><b>Correção</b>Carregar via <code>@font-face</code> as fontes da marca definidas no guia visual, ou trocar a pilha para Instrument Serif e Inter, que já estão carregadas.</div>
+      </div>
+    </article>
+  </div>
+
+  <div class="sub">
+    <h3>1.7 · Sistema, erros e SEO</h3>
+    <p class="note">Pontos positivos: robots.txt e sitemap.xml existem, o checkout e a conta estão bloqueados para robôs, não há erros de console na home, a home tem title e description bons, e o SSL está ativo.</p>
+
+    <article class="f" id="D-23" data-p="P1">
+      <div class="txt">
+        <div class="meta"><span class="id">D-23</span><span class="chip P1">P1</span><span class="chip own">JET</span></div>
+        <h4>Imagem de compartilhamento quebrada (og:image dá 404)</h4>
+        <p>A tag <code>og:image</code> aponta para <code>/assets/preview.jpg</code>, que retorna 404. Todo link do site colado no WhatsApp, Instagram, Facebook ou LinkedIn aparece <b>sem imagem</b>, justo na semana de lançamento.</p>
+        <div class="fix"><b>Correção</b>Subir a imagem de compartilhamento (1200 × 630 px) no caminho certo e testar no <a href="https://developers.facebook.com/tools/debug/" target="_blank" rel="noopener">Sharing Debugger</a> do Facebook. Nas páginas de produto, usar a foto do produto.</div>
+      </div>
+    </article>
+
+    <article class="f" id="D-24" data-p="P2">
+      <div class="txt">
+        <div class="meta"><span class="id">D-24</span><span class="chip P2">P2</span><span class="chip own">JET</span></div>
+        <h4>Títulos e metadados faltando</h4>
+        <ul>
+          <li><code>&lt;title&gt;</code> vazio na Política de Privacidade e na página 404 (a aba do navegador mostra só a URL).</li>
+          <li>As categorias não têm meta description (Lighthouse SEO 92) nem H1.</li>
+          <li>Busca vazia mostra “NULL” como título e no breadcrumb.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="f has-img" id="D-25" data-p="P2">
+      <div class="txt">
+        <div class="meta"><span class="id">D-25</span><span class="chip P2">P2</span><span class="chip own">TE</span><span class="chip own">JET</span></div>
+        <h4>Página 404 com ilustração genérica</h4>
+        <p>A ilustração de banco de imagem (uma mulher dentro do “404”) é a única imagem fora da marca no site.</p>
+        <div class="fix"><b>Correção</b>Uma 404 da marca: uma foto, uma frase na voz TE e links para Novidades e para a busca.</div>
+      </div>
+      <div class="shots"><figure><a href="img/d-404.jpg" target="_blank"><img src="img/d-404.jpg" alt="Página 404" loading="lazy"></a><figcaption>Página 404</figcaption></figure></div>
+    </article>
+  </div>
+
+  <div class="sub">
+    <h3>1.8 · Performance desktop</h3>
+    <div class="block" style="margin-top:8px">
+      <div class="tw"><table>
+        <thead><tr><th>Página</th><th>Performance</th><th>Acessibilidade</th><th>SEO</th><th>LCP</th><th>CLS</th><th>Peso</th></tr></thead>
+        <tbody>
+          <tr><td>Home</td><td class="mid">70</td><td>90</td><td>100</td><td>1,4 s</td><td class="bad">0,741</td><td>1,6 MB</td></tr>
+          <tr><td>Sapatos e Mocassins</td><td>88</td><td>96</td><td>92</td><td>2,1 s</td><td>0,002</td><td>1,1 MB</td></tr>
+          <tr><td>Produto (Sukhoi)</td><td>85</td><td>91</td><td>100</td><td>2,4 s</td><td>0,062</td><td>2,5 MB</td></tr>
+        </tbody>
+      </table></div>
+      <p class="method" style="margin-top:8px">Lighthouse 12.6, preset desktop. CLS bom &lt; 0,1. LCP bom &lt; 2,5 s.</p>
+    </div>
+
+    <article class="f" id="D-26" data-p="P1">
+      <div class="txt">
+        <div class="meta"><span class="id">D-26</span><span class="chip P1">P1</span><span class="chip own">JET</span></div>
+        <h4>A home “pula” enquanto carrega (CLS 0,741)</h4>
+        <p>O conteúdo se desloca durante o carregamento, sete vezes acima do limite bom (0,1). Provavelmente o slider do hero e os cards não reservam altura antes de a imagem chegar. Além de incomodar, isso pesa no ranking do Google.</p>
+        <div class="fix"><b>Correção</b><code>width</code>/<code>height</code> ou <code>aspect-ratio</code> nas imagens do hero e dos cards; altura fixa no container do slider.</div>
+      </div>
+    </article>
+
+    <article class="f" id="D-27" data-p="P2">
+      <div class="txt">
+        <div class="meta"><span class="id">D-27</span><span class="chip P2">P2</span><span class="chip own">JET</span></div>
+        <h4>Imagens em PNG e JavaScript sobrando</h4>
+        <p>As fotos de produto são PNG. Só na página de produto daria para economizar cerca de 1,3 MB convertendo para WebP ou AVIF. Também há cerca de 240 KB de JavaScript que não é usado em nenhuma página.</p>
+        <div class="fix"><b>Correção</b>Servir WebP/AVIF (pela plataforma ou CDN). Carregar sob demanda os scripts que só servem a algumas páginas.</div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============================ MOBILE ============================ -->
+<section class="sec" id="mobile">
+  <header><h2>2 · Mobile + tablet</h2><p class="lab">360 – 1023 px</p></header>
+
+  <div class="sub">
+    <h3>2.1 · Bloqueante: não dá para comprar pelo celular</h3>
+    <article class="f has-img" id="M-01" data-p="P0">
+      <div class="txt">
+        <div class="meta"><span class="id">M-01</span><span class="chip P0">P0</span><span class="chip own">JET</span></div>
+        <h4>O botão “Finalizar compra” não responde no celular nem no tablet</h4>
+        <p>Depois de adicionar um produto, a sacola abre sozinha, mas <b>por baixo</b> da máscara escura (<code>.mask-preview</code>, <code>z-index:100</code>, que fica acima da sacola). Tudo aparece acinzentado e nenhum botão da sacola recebe o toque. Tocar na máscara fecha a sacola; abrir de novo pelo ícone repete o problema. <b>Não existe caminho até o checkout.</b></p>
+        <p>Reproduzido 2 de 2 vezes em iPhone 14 (390 px), Pixel 7 (412 px) e iPad (768 px), com o produto na sacola (contador “1”). No desktop o mesmo fluxo funciona.</p>
+        <div class="fix"><b>Correção</b>Pôr a sacola acima da máscara nos breakpoints &lt; 1024 px (por exemplo <code>.cart-preview{position:fixed; z-index:101}</code>, ou a máscara como irmã anterior da sacola). Testar num iPhone e num Android reais antes de qualquer campanha.</div>
+      </div>
+      <div class="shots phone"><figure><a href="img/m-carrinho-bloqueado.jpg" target="_blank"><img src="img/m-carrinho-bloqueado.jpg" alt="Sacola mobile coberta pela máscara cinza" loading="lazy"></a><figcaption>iPhone 14: sacola com 1 item, tudo sob a máscara e “Finalizar compra” sem resposta</figcaption></figure></div>
+    </article>
+  </div>
+
+  <div class="sub">
+    <h3>2.2 · Header e navegação</h3>
+
+    <article class="f has-img" id="M-02" data-p="P0">
+      <div class="txt">
+        <div class="meta"><span class="id">M-02</span><span class="chip P0">P0</span><span class="chip own">JET</span></div>
+        <h4>Botão de menu fora da tela em 360 px, cortado em 390 px</h4>
+        <p>O logo SVG tem largura fixa (cerca de 250 px) e empurra os ícones para fora:</p>
+        <ul>
+          <li><b>360 px</b> (Galaxy A e boa parte dos Androids): o hambúrguer fica <b>totalmente fora da tela</b> (ícone entre 360 e 388 px) e o menu fica inacessível.</li>
+          <li><b>390 px</b> (iPhone 12–15): o botão passa 6 px da borda e a página ganha rolagem horizontal.</li>
+        </ul>
+        <div class="fix"><b>Correção</b>Logo com <code>width: clamp(150px, 48vw, 250px)</code> e <code>flex-shrink:1</code>; ícones com <code>flex-shrink:0</code>. Conferir em 360, 375, 390 e 412 px.</div>
+      </div>
+      <div class="shots phone"><figure><a href="img/m-360-header.jpg" target="_blank"><img src="img/m-360-header.jpg" alt="Home em 360 px sem botão de menu" loading="lazy"></a><figcaption>360 px: o header não tem botão de menu. Os blocos sobre o hero são os pontos do carrossel (M-04)</figcaption></figure></div>
+    </article>
+
+    <article class="f has-img" id="M-03" data-p="P2">
+      <div class="txt">
+        <div class="meta"><span class="id">M-03</span><span class="chip P2">P2</span><span class="chip own">JET</span></div>
+        <h4>Busca e conta escondidas dentro do menu</h4>
+        <p>No celular, o header só tem logo, sacola e menu. A busca fica dentro do menu, como a palavra “BUSCA”, e a busca em si funciona bem. O menu lista as categorias mas não tem atalho para Lojas, WhatsApp ou Trocas. O contador da sacola fica numa caixinha cinza que parece desabilitada.</p>
+        <div class="fix"><b>Correção</b>Ícone de lupa no header (depois de resolver M-02). No menu, adicionar no rodapé: Lojas · WhatsApp · Trocas.</div>
+      </div>
+      <div class="shots row phone"><figure><a href="img/m-menu.jpg" target="_blank"><img src="img/m-menu.jpg" alt="Menu mobile aberto" loading="lazy"></a><figcaption>Menu (funciona)</figcaption></figure>
+      <figure><a href="img/m-busca.jpg" target="_blank"><img src="img/m-busca.jpg" alt="Busca mobile" loading="lazy"></a><figcaption>Busca (funciona)</figcaption></figure></div>
+    </article>
+  </div>
+
+  <div class="sub">
+    <h3>2.3 · Home</h3>
+
+    <article class="f has-img" id="M-04" data-p="P1">
+      <div class="txt">
+        <div class="meta"><span class="id">M-04</span><span class="chip P1">P1</span><span class="chip own">JET</span></div>
+        <h4>Pontos do carrossel viram blocos pretos e brancos sobre a foto</h4>
+        <p>No mobile e no tablet, os indicadores do slider aparecem como um retângulo preto de 80 px e um quadrado branco com um ícone dentro. Parece um erro de layout em cima da foto principal. O mesmo acontece na galeria da página de produto (4 caixas).</p>
+        <div class="fix"><b>Correção</b>Usar o mesmo estilo do desktop (traço fino) ou pontos de 6–8 px; botões com <code>aria-label</code> e área de toque de 44 px, mas visual discreto.</div>
+      </div>
+      <div class="shots phone"><figure><a href="img/m-home-fold.jpg" target="_blank"><img src="img/m-home-fold.jpg" alt="Home mobile primeira tela" loading="lazy"></a><figcaption>iPhone 14: primeira tela da home</figcaption></figure></div>
+    </article>
+
+    <article class="f" id="M-05" data-p="P1">
+      <div class="txt">
+        <div class="meta"><span class="id">M-05</span><span class="chip P1">P1</span><span class="chip own">TE</span><span class="chip own">JET</span></div>
+        <h4>O hero do celular é a imagem do desktop reduzida</h4>
+        <p>O díptico horizontal de 1920 × 1080 aparece a 390 × 219 px: o modelo vira um detalhe e o sapato some. E o celular baixa uma imagem de 1920 px para mostrar 390.</p>
+        <div class="fix"><b>Correção</b>Arte específica para mobile (4:5 ou 9:16, uma foto só) via <code>&lt;picture&gt;</code>, com versões de 800 a 1200 px.</div>
+      </div>
+    </article>
+
+    <article class="f has-img" id="M-06" data-p="P2">
+      <div class="txt">
+        <div class="meta"><span class="id">M-06</span><span class="chip P2">P2</span><span class="chip own">TE</span><span class="chip own">JET</span></div>
+        <h4>Seis telas de rolagem até o primeiro produto e de volta</h4>
+        <p>Cada card de categoria ocupa uma tela inteira (3 telas) antes de NOVIDADES, e depois mais 3 telas cheias para About Us, Cuidados e Lojas. O texto dos rótulos dos cards (cerca de 8 px) é ilegível no celular.</p>
+        <div class="fix"><b>Correção</b>Categorias em carrossel horizontal ou em grade de 2 colunas, mais baixa; Novidades logo depois do hero. About / Cuidados / Lojas em 3 faixas mais baixas.</div>
+      </div>
+      <div class="shots phone"><figure><a href="img/m-cards.jpg" target="_blank"><img src="img/m-cards.jpg" alt="Card de categoria ocupando a tela" loading="lazy"></a><figcaption>Um card por tela</figcaption></figure></div>
+    </article>
+
+    <article class="f has-img" id="M-07" data-p="P2">
+      <div class="txt">
+        <div class="meta"><span class="id">M-07</span><span class="chip P2">P2</span><span class="chip own">JET</span></div>
+        <h4>“COMPRAR” que não compra</h4>
+        <p>Na home, o botão diz “COMPRAR” com ícone de sacola; na listagem, o mesmo botão diz “VER PRODUTO”. Os dois só abrem a página de produto. A área de toque é de 17 px de altura (o mínimo recomendado é 44 px).</p>
+        <div class="fix"><b>Correção</b>Um rótulo só (“Ver produto”), sem ícone de sacola, ou deixar o card inteiro clicável e tirar o botão.</div>
+      </div>
+      <div class="shots phone"><figure><a href="img/m-novidades.jpg" target="_blank"><img src="img/m-novidades.jpg" alt="Novidades mobile com botão COMPRAR e banner de privacidade" loading="lazy"></a><figcaption>Novidades: “COMPRAR” e o banner de privacidade ocupando cerca de 25% da tela</figcaption></figure></div>
+    </article>
+
+    <article class="f" id="M-08" data-p="P1">
+      <div class="txt">
+        <div class="meta"><span class="id">M-08</span><span class="chip P1">P1</span><span class="chip own">JET</span></div>
+        <h4>Banner de privacidade ocupa um quarto da tela</h4>
+        <p>No celular, o aviso tem 4 linhas mais o botão e fica fixo sobre o conteúdo em todas as páginas até o clique em ENTENDI (ver também D-06).</p>
+        <div class="fix"><b>Correção</b>Uma linha (“Usamos cookies. <u>Política</u>”) com o botão ao lado, ou um banner compacto de consentimento, se D-06 concluir que ele é necessário.</div>
+      </div>
+    </article>
+  </div>
+
+  <div class="sub">
+    <h3>2.4 · Listagem e produto</h3>
+
+    <article class="f has-img" id="M-09" data-p="P2">
+      <div class="txt">
+        <div class="meta"><span class="id">M-09</span><span class="chip P2">P2</span><span class="chip own">JET</span></div>
+        <h4>Listagem: grade de 2 colunas boa, botão sobrando</h4>
+        <p>A grade funciona bem. O botão “VER PRODUTO” preto, repetido em todos os cards, pesa mais que a foto e o nome. Valem aqui D-11 (fotos), D-12 (parcelamento) e D-14 (filtro).</p>
+      </div>
+      <div class="shots phone"><figure><a href="img/m-plp.jpg" target="_blank"><img src="img/m-plp.jpg" alt="Listagem mobile" loading="lazy"></a><figcaption>Sapatos e Mocassins, iPhone 14</figcaption></figure></div>
+    </article>
+
+    <article class="f has-img" id="M-10" data-p="P1">
+      <div class="txt">
+        <div class="meta"><span class="id">M-10</span><span class="chip P1">P1</span><span class="chip own">JET</span></div>
+        <h4>Produto: sem botão fixo de compra e galeria com indicadores quebrados</h4>
+        <ul>
+          <li>Ao rolar até a descrição, o botão “Adicionar à sacola” some. Não há barra fixa no rodapé.</li>
+          <li>A galeria usa os mesmos blocos de M-04 como indicadores.</li>
+          <li>O guia de tamanhos está enterrado no fim da descrição (D-15), um problema ainda maior no celular.</li>
+          <li>O breadcrumb fica depois da galeria, separado do nome do produto.</li>
+        </ul>
+        <div class="fix"><b>Correção</b>Barra fixa inferior com preço e “Adicionar à sacola” (que leva ao seletor se não houver tamanho). Indicadores discretos. Link “Guia de tamanhos” ao lado de “Tamanho”.</div>
+      </div>
+      <div class="shots row phone"><figure><a href="img/m-pdp.jpg" target="_blank"><img src="img/m-pdp.jpg" alt="Produto mobile" loading="lazy"></a><figcaption>Produto: indicadores da galeria</figcaption></figure>
+      <figure><a href="img/m-toast.jpg" target="_blank"><img src="img/m-toast.jpg" alt="Toast verde no mobile" loading="lazy"></a><figcaption>Toast verde cobrindo o header (D-18)</figcaption></figure></div>
+    </article>
+  </div>
+
+  <div class="sub">
+    <h3>2.5 · Tablet (768 – 1023 px: iPad em pé)</h3>
+    <p class="note">Nessa faixa o site carrega um terceiro header, diferente do mobile e do desktop, e o menu não funciona. Em 1024 px ou mais, volta o header desktop normal.</p>
+
+    <article class="f has-img" id="M-11" data-p="P1">
+      <div class="txt">
+        <div class="meta"><span class="id">M-11</span><span class="chip P1">P1</span><span class="chip own">JET</span></div>
+        <h4>O menu do tablet abre uma tela branca vazia</h4>
+        <p>Ao tocar no ícone do menu, a página fica branca, com um botão “Busca” sem estilo (aparência de HTML puro) e um X. Nenhuma categoria aparece. Testado em 768 e 820 px.</p>
+        <div class="fix"><b>Correção</b>Aplicar nessa faixa o mesmo menu do mobile (ou o drawer do desktop). Provavelmente falta o CSS do menu num breakpoint intermediário.</div>
+      </div>
+      <div class="shots phone"><figure><a href="img/t-menu.jpg" target="_blank"><img src="img/t-menu.jpg" alt="Menu do tablet vazio" loading="lazy"></a><figcaption>768 px: menu aberto</figcaption></figure></div>
+    </article>
+
+    <article class="f has-img" id="M-12" data-p="P1">
+      <div class="txt">
+        <div class="meta"><span class="id">M-12</span><span class="chip P1">P1</span><span class="chip own">JET</span></div>
+        <h4>Header do tablet com outro visual e logo ilegível</h4>
+        <p>O fundo é cinza translúcido em vez de preto, o logo branco fica sobre a foto clara (quase invisível), há um quadrado branco vazio no lugar do ícone de menu e os ícones são verde-oliva, uma cor que não aparece em nenhum outro lugar do site.</p>
+        <div class="fix"><b>Correção</b>Usar o header preto do mobile ou do desktop também entre 768 e 1023 px.</div>
+      </div>
+      <div class="shots phone"><figure><a href="img/t-header.jpg" target="_blank"><img src="img/t-header.jpg" alt="Header tablet" loading="lazy"></a><figcaption>768 px: header cinza, quadrado branco, logo sobre a foto</figcaption></figure></div>
+    </article>
+  </div>
+
+  <div class="sub">
+    <h3>2.6 · Performance e acessibilidade mobile</h3>
+    <div class="block" style="margin-top:8px">
+      <div class="tw"><table>
+        <thead><tr><th>Página</th><th>Performance</th><th>Acessibilidade</th><th>LCP</th><th>CLS</th><th>Peso</th></tr></thead>
+        <tbody>
+          <tr><td>Home</td><td>83</td><td>94</td><td class="mid">4,2 s</td><td>0</td><td>1,6 MB</td></tr>
+          <tr><td>Sapatos e Mocassins</td><td class="mid">68</td><td>100</td><td class="bad">8,1 s</td><td>0,075</td><td>1,1 MB</td></tr>
+          <tr><td>Produto (Sukhoi)</td><td class="mid">70</td><td>91</td><td class="bad">11,1 s</td><td>0,002</td><td>2,6 MB</td></tr>
+        </tbody>
+      </table></div>
+      <p class="method" style="margin-top:8px">Lighthouse 12.6, mobile com 4G simulado. LCP bom &lt; 2,5 s.</p>
+    </div>
+
+    <article class="f" id="M-13" data-p="P1">
+      <div class="txt">
+        <div class="meta"><span class="id">M-13</span><span class="chip P1">P1</span><span class="chip own">JET</span></div>
+        <h4>Produto leva 11 s para mostrar a foto principal no 4G</h4>
+        <p>As causas são as mesmas de D-27 e M-05, amplificadas no celular: fotos em PNG, hero de 1920 px servido a uma tela de 390 px e cerca de 240 KB de JavaScript não usado. É aqui que a mídia paga vai trazer o tráfego.</p>
+        <div class="fix"><b>Correção</b>WebP/AVIF, <code>srcset</code> com tamanhos para mobile, <code>fetchpriority="high"</code> na primeira foto do produto e lazy-load nas demais.</div>
+      </div>
+    </article>
+
+    <article class="f" id="M-14" data-p="P1">
+      <div class="txt">
+        <div class="meta"><span class="id">M-14</span><span class="chip P1">P1</span><span class="chip own">JET</span></div>
+        <h4>Zoom bloqueado no celular</h4>
+        <p>A tag viewport tem <code>maximum-scale=1.0, user-scalable=no</code>: ninguém consegue ampliar com os dedos, nem o texto nem as fotos do produto. É um problema de acessibilidade (o Lighthouse aponta) e de venda, porque o cliente quer ver o couro de perto.</p>
+        <div class="fix"><b>Correção</b><code>&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;</code></div>
+      </div>
+    </article>
+
+    <article class="f" id="M-15" data-p="P2">
+      <div class="txt">
+        <div class="meta"><span class="id">M-15</span><span class="chip P2">P2</span><span class="chip own">JET</span></div>
+        <h4>Áreas de toque pequenas</h4>
+        <p>COMPRAR / VER PRODUTO (17 px de altura), as bandeiras do rodapé (24 × 16), o X da sacola (33 × 26) e o link da política no banner (17 px). O mínimo recomendado é 44 × 44 px.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+</main>
+<footer class="end">Terrible Enfant · review interna do site BR · 8 dez 2026 · <a href="#top">voltar ao topo</a></footer>
+
+<script>
+(function(){
+  var KEY='te-review-site-bra-v1';
+  var done={};
+  try{ done=JSON.parse(localStorage.getItem(KEY)||'{}')||{}; }catch(e){ done={}; }
+  function save(){ try{ localStorage.setItem(KEY, JSON.stringify(done)); }catch(e){} }
+  var cards=[].slice.call(document.querySelectorAll('article.f'));
+  cards.forEach(function(a){
+    var id=a.id, txt=a.querySelector('.txt');
+    var l=document.createElement('label'); l.className='done';
+    var c=document.createElement('input'); c.type='checkbox'; c.checked=!!done[id];
+    l.appendChild(c); l.appendChild(document.createTextNode('Resolvido'));
+    txt.appendChild(l);
+    if(done[id]) a.classList.add('is-done');
+    c.addEventListener('change',function(){ if(c.checked){done[id]=1;}else{delete done[id];} a.classList.toggle('is-done',c.checked); save(); apply(); stats(); });
+  });
+  var cur='all', hide=document.getElementById('hideDone');
+  function apply(){
+    cards.forEach(function(a){
+      var p=a.getAttribute('data-p');
+      var show=(cur==='all'||p===cur) && !(hide.checked && a.classList.contains('is-done'));
+      a.classList.toggle('hidden',!show);
+    });
+    [].forEach.call(document.querySelectorAll('.sub'),function(s){
+      var any=s.querySelector('article.f:not(.hidden)')||s.querySelector('.block');
+      s.classList.toggle('hidden', cur!=='all' && !s.querySelector('article.f:not(.hidden)'));
+    });
+  }
+  [].forEach.call(document.querySelectorAll('.flt button'),function(b){
+    b.addEventListener('click',function(){
+      cur=b.getAttribute('data-f');
+      [].forEach.call(document.querySelectorAll('.flt button'),function(x){x.setAttribute('aria-pressed', x===b?'true':'false');});
+      apply();
+    });
+  });
+  hide.addEventListener('change',apply);
+  function stats(){
+    var n={P0:0,P1:0,P2:0}, d=0, total=0;
+    cards.forEach(function(a){ var p=a.getAttribute('data-p'); if(n[p]!==undefined){n[p]++; total++; if(a.classList.contains('is-done')) d++;} });
+    document.getElementById('stats').innerHTML=
+      '<div class="stat p0"><b>'+n.P0+'</b><span>P0 · bloqueia</span></div>'+
+      '<div class="stat p1"><b>'+n.P1+'</b><span>P1 · alto impacto</span></div>'+
+      '<div class="stat"><b>'+n.P2+'</b><span>P2 · polimento</span></div>'+
+      '<div class="stat"><b>'+d+'/'+total+'</b><span>resolvidos (neste navegador)</span></div>';
+  }
+  stats();
+})();
+</script>
+</body>
+</html>
